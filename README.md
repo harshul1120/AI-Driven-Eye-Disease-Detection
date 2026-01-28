@@ -75,6 +75,7 @@ This project demonstrates how deep learning can be effectively applied to medica
 
 
 **Author:** Harshul Gupta
+
 **Department:** Electrical Engineering  
 **Institute:** National Institute of Technology Delhi  
 
